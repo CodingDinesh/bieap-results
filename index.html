@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BIEAP Results 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <img src="logo.png" alt="BIEAP Logo" class="logo">
+
+    <h1>Board of Intermediate Education Andhra Pradesh</h1>
+    <h2>Intermediate Results 2026</h2>
+
+    <div class="form-box">
+        <input type="text" id="hallticket" placeholder="Enter Hall Ticket Number">
+        <button onclick="getResult()">Get Result</button>
+    </div>
+</div>
+
+<script>
+function getResult() {
+    let ht = document.getElementById("hallticket").value;
+
+    if(ht === "") {
+        alert("Please enter hall ticket number");
+    } else {
+        // redirect to result page
+        window.location.href = "result.html";
+    }
+}
+</script>
+
+</body>
+</html>
